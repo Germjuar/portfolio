@@ -29,13 +29,10 @@ Here is a selection of my recent data science projects, applying statistical mod
 
 •	**Election Survey Statistical Weighting:** Analyzed ANES election data in R with a University of Michigan undergraduate cohort to demonstrate the critical impact of sampling design and statistical weights on generating representative population models.
 
-## Future Goals
+## Career Goals
 
-My primary career goal is to become a data scientist, statistician, or research assistant dedicated to public-interest research. My focus is on gaining real-world experience that transforms complex data into policies and tangibly improves people's lives.
+My primary career goal is to become a data scientist, statistician, or research assistant dedicated to public-interest research. I want to partner with local governments and nonprofits to transform complex datasets into data-based decision-making and policies that tangibly improve people's lives. I aim to make sure that data is actively used to advocate for improved outcomes rather than remaining siloed and unanalyzed.   
 
-Currently, my work with the Oregon Policy Analysis Lab and Corvallis Housing First serves as a pivotal step in this journey. I am actively bridging the gap between statistical analysis and community advocacy. These experiences reinforce my belief that data must be actively used to advocate for equitable outcomes rather than remaining stored and unanalyzed.
+My current experiences and skill set reaffirm my ability to take on this mission. As the data and impact liaison at the Oregon Policy Analysis Lab, I develop interactive GIS demographic dashboards and serve as a liaison to external organizations, evaluating data collection methods to integrate statewide datasets for greater impact and lessen redundancies for nonprofits in the state of Oregon. At the same time, my role as a Research Assistant at Corvallis Housing First has strengthened my skills in survey methodology and data collection, specifically through designing an accessible, trauma-informed survey to help the organization measure impact and extracting service metrics from a custom Shelterware database. These experiences have shown me how to bridge rigorous statistical analysis and community advocacy.
 
-Looking ahead, I am committed to continuously developing my technical and analytical skills every day. I do not just want to be a productive contributor; my ambition is to become a leader in the field of data science. As I continue to grow and excel in my field, I am committed to passing on my knowledge. I plan to remain deeply involved with organizations like the Society of Hispanic Professional Engineers. I want to serve as a spotlight for marginalized communities, demonstrating the empowering use of higher education and highlighting data science as an accessible, impactful career path.
-
-
-
+Looking ahead, I am committed to continuously improving my technical and analytical skills so that I can grow from a productive contributor into a leader in the field. Just as important as my technical growth is passing my knowledge on to others. Drawing on my leadership experience as Vice President of the Society of Hispanic Professional Engineers (SHPE), I plan to remain deeply involved with organizations like SHPE. I want to spotlight marginalized communities, demonstrating the empowering value of higher education and highlighting data science as an accessible, impactful career path.  
