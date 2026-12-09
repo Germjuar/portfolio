@@ -36,3 +36,8 @@ My primary career goal is to become a data scientist, statistician, or research 
 My current experiences and skill set reaffirm my ability to take on this mission. As the data and impact liaison at the Oregon Policy Analysis Lab, I develop interactive GIS demographic dashboards and serve as a liaison to external organizations, evaluating data collection methods to integrate statewide datasets for greater impact and lessen redundancies for nonprofits in the state of Oregon. At the same time, my role as a Research Assistant at Corvallis Housing First has strengthened my skills in survey methodology and data collection, specifically through designing an accessible, trauma-informed survey to help the organization measure impact and extracting service metrics from a custom Shelterware database. These experiences have shown me how to bridge rigorous statistical analysis and community advocacy.
 
 Looking ahead, I am committed to continuously improving my technical and analytical skills so that I can grow from a productive contributor into a leader in the field. Just as important as my technical growth is passing my knowledge on to others. Drawing on my leadership experience as Vice President of the Society of Hispanic Professional Engineers (SHPE), I plan to remain deeply involved with organizations like SHPE. I want to spotlight marginalized communities, demonstrating the empowering value of higher education and highlighting data science as an accessible, impactful career path.  
+
+## Contact Info
+
+Email: germjuarez@outlook.com
+LinkedIn: (Fill in Later)
