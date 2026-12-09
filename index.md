@@ -40,4 +40,3 @@ Looking ahead, I am committed to continuously improving my technical and analyti
 ## Contact Info
 
 Email: germjuarez@outlook.com
-LinkedIn: (Fill in Later)
