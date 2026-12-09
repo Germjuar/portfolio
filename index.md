@@ -40,3 +40,7 @@ Looking ahead, I am committed to continuously improving my technical and analyti
 ## Contact Info
 
 Email: germjuarez@outlook.com
+
+## Resume
+
+[Download my Resume](./resume.pdf)
