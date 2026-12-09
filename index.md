@@ -1,7 +1,7 @@
 # German Juarez
 
 ## Bio
-Hi, I’m German Juarez, a Data Science student at Oregon State University driven by my passion for storytelling and social equity. 
+Hi, I’m German Juarez, a Data Science student at Oregon State University driven by my passion for storytelling and social equity.
 
 Growing up as a Hispanic first-generation student in a rural community, I navigated systemic setbacks all the time. Those experiences shaped my core mission: to use data as a tool to improve society and advocate for others.
 
